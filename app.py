@@ -5,16 +5,16 @@ st.set_page_config(page_title="ChatMate", page_icon="🤖")
 
 # ---------- Configuration ----------
 PROVIDERS = {
-    "Ollama (local)": {
-        "base_url": "http://localhost:11434/v1",
-        "key_name": None,  # local, so no key needed
-        "models": ["llama3.2"],  # add more after: ollama pull qwen2.5:3b
-    },
     "Groq (cloud)": {
         "base_url": "https://api.groq.com/openai/v1",
         "key_name": "GROQ_API_KEY",
         # Free models change over time: check console.groq.com/docs/models
         "models": ["openai/gpt-oss-20b", "openai/gpt-oss-120b", "qwen/qwen3.8-27b"],
+    },
+    "Ollama (local)": {
+        "base_url": "http://localhost:11434/v1",
+        "key_name": None,  # local, so no key needed
+        "models": ["llama3.2"],  # add more after: ollama pull qwen2.5:3b
     },
 }
 
